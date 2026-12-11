@@ -37,8 +37,9 @@
     ./main --offline rxdata.pcm
     python3 ../plots.py rxdata.pcm
 
-#### Сборка без GUI из корня репозитория
+#### Сборка с GUI из корня репозитория
 
-    cmake -S project -B project/build/console -DSDR_GUI=OFF
-    cmake --build project/build/console
-
+    ./build/main
+    ./build/main --gui
+    ./build/main Rx --freq 1 --gui
+    ./build/main Tx --freq 1 qpsk --gui 
