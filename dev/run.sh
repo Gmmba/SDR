@@ -1,6 +1,6 @@
-set -e
+#!/bin/sh
+set -eu
+
 cd "$(dirname "$0")"
-mkdir -p build
-cd build
-cmake ..
-make -j"$(nproc)"
+cmake -S . -B build "$@"
+cmake --build build --parallel
