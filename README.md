@@ -24,13 +24,13 @@
     git clone --recurse-submodules https://github.com/Gmmba/SDR.git
     cd SDR
     sudo apt install build-essential cmake libsoapysdr-dev libglfw3-dev libgl-dev
-    sh project/run.sh
-    cd project/build
+    sh dev/run.sh
+    cd dev/build
     ./main
 
 ### Консольный запуск и обработка записи
 
-    cd project/build
+    cd dev/build
     ./main Rx --freq 1
     ./main Tx --freq 1 qpsk
     ./main Tx --freq 1 --pattern
